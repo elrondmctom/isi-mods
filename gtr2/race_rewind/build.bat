@@ -7,7 +7,7 @@ if not exist "%OUT%" mkdir "%OUT%"
 set "FLAGS=-O2 -s -static -static-libgcc -Wall -Wextra -Werror -std=gnu11 -fno-strict-aliasing"
 gcc -shared %FLAGS% -Wl,--kill-at -o "%OUT%\RewindLogger.dll" rewind_log.c -lpsapi || exit /b 1
 gcc -shared %FLAGS% -DRL_TEST -Wl,--kill-at -o "%OUT%\RewindLogger_test.dll" rewind_log.c -lpsapi || exit /b 1
-set "SDK=..\..\sdk\tools\sdk"
+set "SDK=..\..\f1c\sdk\tools\sdk"
 set "INC=-Wno-unknown-pragmas -I. -I%SDK% -I%SDK%\..\..\mods\sdk"
 gcc -shared %FLAGS% %INC% -Wl,--kill-at -o "%OUT%\GTR2Rewind.dll" gtr2_rewind.c snap_core.c page_track.c || exit /b 1
 gcc -shared %FLAGS% %INC% -DRL_TEST -Wl,--kill-at -o "%OUT%\GTR2Rewind_test.dll" gtr2_rewind.c snap_core.c page_track.c || exit /b 1

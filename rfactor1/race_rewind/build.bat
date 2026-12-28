@@ -8,7 +8,7 @@ set "FLAGS=-O2 -s -static -static-libgcc -Wall -Wextra -Werror -std=gnu11 -fno-s
 gcc -shared %FLAGS% -Wl,--kill-at -o "%OUT%\RewindLogger.dll" rewind_log.c find_code.c -lpsapi || exit /b 1
 gcc -shared %FLAGS% -DRL_TEST -Wl,--kill-at -o "%OUT%\RewindLogger_test.dll" rewind_log.c find_code.c -lpsapi || exit /b 1
 set "ENG=..\..\gtr2\race_rewind"
-set "SDK=..\..\sdk\tools\sdk"
+set "SDK=..\..\f1c\sdk\tools\sdk"
 set "INC=-Wno-unknown-pragmas -I. -I%ENG% -I%SDK% -I%SDK%\..\..\mods\sdk"
 set "SRC=rf_rewind.c find_code.c %ENG%\snap_core.c %ENG%\page_track.c"
 gcc -shared %FLAGS% %INC% -Wl,--kill-at -o "%OUT%\rFactorRewind.dll" %SRC% || exit /b 1

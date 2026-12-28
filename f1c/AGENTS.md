@@ -3,6 +3,9 @@
 Read `LLM_GUIDE.md` first. It explains the game, the SDK, the evidence
 system and how mods are built and tested.
 
+Paths in these documents start at this folder, `f1c/`, not at the root of the
+repository. The sister games are in `../gtr2/` and `../rfactor1/`.
+
 ## Before changing anything
 
 1. Read `LLM_GUIDE.md`, `CONTRIBUTING.md` and `sdk/docs/MOD_STANDARD.md`.

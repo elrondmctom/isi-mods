@@ -1,5 +1,5 @@
 /* Race Rewind snapshot engine, variant for games that fill their 4 GB.
- * Fork of mods/race_rewind/snap_core.h (same calls). The first full copy and the
+ * Fork of f1c/mods/race_rewind/snap_core.h (same calls). The first full copy and the
  * undo records live in page-file sections, outside this process's address space,
  * and are looked at through a few small windows. Blocks born later are small and
  * change often: their copies stay in a normal heap.

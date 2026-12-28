@@ -1,7 +1,7 @@
 # GTR2 rewind 0.6.0 (experimental)
 
 Ctrl+Shift+R in an offline race: back about 5 s per press, then paused until a key is pressed (or the game's own
-pause key). ESC does not resume by itself. Same idea and engine as `mods/race_rewind` (F1 Challenge 99-02).
+pause key). ESC does not resume by itself. Same idea and engine as `f1c/mods/race_rewind` (F1 Challenge 99-02).
 **Status: passes all tests outside the game. Works in GTR2: 0.6.0 ran a full race with 4 rewinds, no exceptions.
 The frame with a point takes 7-13 ms (others about 3 ms). Tried so far: one smaller race (417 MB); not yet the 827 MB size.**
 

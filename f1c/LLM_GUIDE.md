@@ -22,7 +22,7 @@ is closed source, but everything a mod needs to talk to it is public:
 
 | Repo | Contents | License |
 | --- | --- | --- |
-| this repo | `mods/` (shipped source of every mod) and `sdk/` (tools, headers, docs, findings, all research) | GPL-3.0 |
+| this repo, folder `f1c/` (paths below start here) | `mods/` (shipped source of every mod) and `sdk/` (tools, headers, docs, findings, all research) | GPL-3.0 |
 | corpus repo | decompiled game functions, skeletons, shadow source, analysis indexes, call graph, strings | reference material, see its README |
 
 The corpus is kept apart so the mods repo stays clean. You need it for

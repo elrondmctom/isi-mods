@@ -3,7 +3,7 @@
  * For the readable GTR2.exe (Steam / "Digital"), loaded by its own plugin loader. GPL-3.0, see repository licence.
  * Capture and restore run on the game thread inside the game's own per-frame question
  * "do you want graphics data?" (0x51DEB0, end of the main loop, after Present). See README.md.
- * Engine: snap_core.c (here: a fork that keeps its copies outside the 4 GB) and page_track.c. Pattern: mods/race_rewind/race_rewind.c. */
+ * Engine: snap_core.c (here: a fork that keeps its copies outside the 4 GB) and page_track.c. Pattern: f1c/mods/race_rewind/race_rewind.c. */
 #define WIN32_LEAN_AND_MEAN
 #define _WIN32_WINNT 0x0601
 #include <windows.h>

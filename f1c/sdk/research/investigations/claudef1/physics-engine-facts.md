@@ -1,6 +1,6 @@
 # Physics and engine facts (F1.exe)
 
-From the f1c-mods SDK (`C:\Formula1\git\f1c-mods`), checked 2026-11-25.
+From the F1C SDK (`C:\Formula1\git\isi-mods\f1c\sdk`), checked 2026-11-25.
 Sources are given so they can be re-checked.
 
 ## Player engine power

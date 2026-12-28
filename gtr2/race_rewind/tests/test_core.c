@@ -1,4 +1,4 @@
-/* From mods/race_rewind/tests; here the engine also gets its work in random small slices.
+/* From f1c/mods/race_rewind/tests; here the engine also gets its work in random small slices.
  * Randomised model test: every restore must match an independent full copy. */
 #include "../snap_core.h"
 #include "../page_track.h"

@@ -4,7 +4,7 @@ Folder: `C:\Formula1\plugins\lightloader\` — each plugin is `<mod>.dll` plus
 `<mod>.ini` plus a log. Every .ini is read once at game start: edit with the
 game closed, or in Lightloader. Switch plugins on and off in Lightloader
 Manager (v2.4.7; loader 2.4.4), which writes `LightloaderDisabled.ini`
-(`<dll>=1` = skipped). Source of all plugins: `C:\Formula1\git\f1c-mods\mods\`.
+(`<dll>=1` = skipped). Source of all plugins: `C:\Formula1\git\isi-mods\f1c\mods\`.
 
 | Plugin | Version | State | Notes |
 |---|---|---|---|
