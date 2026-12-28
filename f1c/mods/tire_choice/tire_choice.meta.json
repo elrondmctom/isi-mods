@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "tire_choice",
+  "name": "Tire Choice",
+  "version": "0.1.0",
+  "description": "Pick any tire compound at your pit stops in the race, not only the dry one you started on. AI cars are unchanged. Offline only.",
+  "paid": false,
+  "settings": "tire_choice.ini",
+  "lightloader": ">=2.0.0"
+}

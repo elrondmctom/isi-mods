@@ -69,3 +69,7 @@ Works in the game: `mods/puncture_test`, player's car only. Hits puncture tires 
 Next (0.5.0 is installed): drive a prewar car with hits at the rear, read the log before the next game start, check the `car:` line (2022 is done) and compare the `contact:` and `hit over` lines in
 `puncture_test_log.txt`, then tune the odds at `ChancePercent=100`. Kerb strikes and debris are not covered: they are not contacts.
 AI cars, radio calls and sounds are not done. Open: why one game start failed on 2026-12-27; a later start with the same DLL worked.
+
+## Tire Choice (2026-12-28)
+`mods/tire_choice` 0.1.0 works in the game (owner's report). Possible extension, not requested: AI cars choosing another dry
+compound. The AI always returns to its starting type on a dry track (`0x42A3D0`) and only knows the standard compound names (`0x4A4830`).
