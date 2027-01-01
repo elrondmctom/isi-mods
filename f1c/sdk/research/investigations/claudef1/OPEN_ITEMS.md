@@ -73,3 +73,6 @@ AI cars, radio calls and sounds are not done. Open: why one game start failed on
 ## Tire Choice (2026-12-28)
 `mods/tire_choice` 0.1.0 works in the game (owner's report). Possible extension, not requested: AI cars choosing another dry
 compound. The AI always returns to its starting type on a dry track (`0x42A3D0`) and only knows the standard compound names (`0x4A4830`).
+
+## One game for all three (2027-01-01)
+Studied only, see `consolidation-feasibility.md`. On hold (owner's decision). Options: shared front end, conversion pilot into rFactor 1, or both.

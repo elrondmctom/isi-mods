@@ -20,6 +20,7 @@ then whichever doc below fits the task.
 | [HANDOVER-rewind-other-isi-games.md](HANDOVER-rewind-other-isi-games.md) | Porting Race Rewind to GTR2 and rFactor 1: file facts, lessons, checklist |
 | [HANDOVER-rewind-rfactor.md](HANDOVER-rewind-rfactor.md) | Rewind for rFactor 1: file facts, leads, lessons from GTR2, steps |
 | [puncture-feasibility.md](puncture-feasibility.md) | Punctures in the Mechanical Failures plugin: feasible, test plugin in `f1c/mods/puncture_test` |
+| [consolidation-feasibility.md](consolidation-feasibility.md) | F1 Challenge, rFactor 1 and GTR2 in one game: inventory, archive formats, options |
 | [gtr2/](../../../../../gtr2/README.md) | GTR2: rewind plugin, findings, investigation record (top-level folder) |
 | [rfactor1/](../../../../../rfactor1/README.md) | rFactor 1: feasibility report, logging plugin |
 | [tools/](tools/) | `record_telemetry.py`, `analyse_run.py`, `pe_lookup.py` (look things up in a readable program) |

@@ -2,6 +2,9 @@
 
 Newest first. "Game files" means anything the game or Lightloader reads.
 
+## 2027-01-01
+- **Consolidation feasibility** (`consolidation-feasibility.md`): can F1 Challenge, rFactor 1 and GTR2 become one game? Files only read, no game file changed.
+
 ## 2026-12-28
 - **Tire Choice 0.1.0** written (`mods/tire_choice`, owner's request): all dry compounds in the race pit menu, player's car only.
   Passes all tests on the real F1.exe menu code outside the game. Installed (owner's OK) as `plugins\lightloader\tire_choice.dll` + `.ini`; two new files, nothing replaced. Undo: delete them. Driven the same day: works (owner's report).
